@@ -1,3 +1,10 @@
+## [5.1.12](https://github.com/podium-lib/context/compare/v5.1.11...v5.1.12) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @podium/schemas to v5.2.2 ([#345](https://github.com/podium-lib/context/issues/345)) ([5d46647](https://github.com/podium-lib/context/commit/5d46647a681dbae4083fdde9bf89f7793ab2ce3e))
+
 ## [5.1.11](https://github.com/podium-lib/context/compare/v5.1.10...v5.1.11) (2026-04-25)
 
 
